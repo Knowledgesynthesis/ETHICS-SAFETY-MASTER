@@ -41,7 +41,7 @@ export const DOMAIN: Domain = {
     { id: 'pr-fr-93', label: 'HHS. Public Health Service policies on research misconduct, final rule. Fed Regist 2024;89:76280-76309', year: 2024, url: 'https://www.federalregister.gov/documents/2024/09/17/2024-20814/public-health-service-policies-on-research-misconduct' },
     { id: 'pr-ecfr-11', label: '42 CFR Part 11: Clinical trials registration and results information submission (FDAAA 801)', year: 2016, url: 'https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-11' },
     { id: 'pr-consort', label: 'Hopewell S et al. CONSORT 2025 statement: updated guideline for reporting randomised trials', year: 2025, url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11996237/' },
-    { id: 'pr-grud', label: 'Grudniewicz A et al. Predatory journals: no definition, no defence. Nature 2019;576:210-212', year: 2019, url: 'https://doi.org/10.1038/d41586-019-03759-y', note: 'definition from memory of the article; PubMed shows no abstract' },
+    { id: 'pr-grud', label: 'Grudniewicz A et al. Predatory journals: no definition, no defence. Nature 2019;576:210-212', year: 2019, url: 'https://doi.org/10.1038/d41586-019-03759-y' },
     // Research ethics
     { id: 'pr-nuremberg', label: 'The Nuremberg Code (1947)', year: 1947, url: 'https://avalon.law.yale.edu/imt/nurecode.asp' },
     { id: 'pr-tuskegee', label: 'CDC: The Untreated Syphilis Study at Tuskegee, timeline', year: 2024, url: 'https://www.cdc.gov/tuskegee/about/timeline.html' },
@@ -1233,7 +1233,6 @@ export const DOMAIN: Domain = {
     'START capillary refill >2 seconds is from a county EMS protocol; CHEMM confirms the parameters and the 30/min respiratory cut-off.',
     'Emanuel et al. (NEJM 2020) values and recommendations were read in a University of Michigan summary; the NEJM full text did not load.',
     'Willowbrook details are from the 1986 abstract; Beecher 1966 content is from standard history (citation record only); Gelsinger details are from a secondary historical account.',
-    'The predatory-journal definition attributed to Grudniewicz et al. (Nature 2019) is quoted from memory of the article.',
     'Status of 45 CFR 84.56 after Texas v. Kennedy (September 2026) is from a news report that described only the community-integration provisions being struck.',
     'CMS Program Integrity Manual §3.3.2.5 was read only in part (date and author identifiable; change clearly and permanently denoted).',
     'Timeline dates not re-read in a primary source this session: Willowbrook start (placed at 1956), Declaration of Helsinki adoption in 1964, and Beecher\'s count of 22 studies.',
